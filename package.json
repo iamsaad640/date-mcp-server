@@ -1,0 +1,16 @@
+{
+  "name": "date-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for date and time operations",
+  "main": "date-server.js",
+  "scripts": {
+    "start": "node date-server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["mcp", "date", "time", "server"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.4"
+  }
+}
